@@ -1,0 +1,22 @@
+# Dépendances Composer (régénérées via 'composer install')
+/vendor/
+
+# Variables d'environnement et secrets
+.env
+.env.local
+*.env
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers de clés exportées (sécurité)
+*.ske
