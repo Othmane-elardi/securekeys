@@ -29,7 +29,7 @@ Application web sécurisée permettant aux utilisateurs de générer, stocker, i
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/<ton-username>/securekeys.git
+git clone https://github.com/Othmane-elardi/securekeys.git
 cd securekeys
 composer install
 cp .env.example .env
@@ -45,7 +45,10 @@ php -S localhost:8000
 
 ## 📸 Aperçu
 
-*(Ajoute ici 2-3 captures d'écran du dashboard, de la page de connexion, et de l'export de clés)*
+<img width="1280" height="672" alt="L&#39;interface utilisateur (mode claire)" src="https://github.com/user-attachments/assets/5ac79c7f-e31c-481e-9b28-b9bdec07bd94" />
+<img width="1131" height="967" alt="Page d_authentification" src="https://github.com/user-attachments/assets/5eac6d1d-a4a8-4790-a587-c4b7a024e65b" />
+
+
 
 ## 📄 Licence
 
